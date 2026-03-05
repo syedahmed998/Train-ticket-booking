@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## #Assignment-CloudBees
 ```
 To fulfill the requirements and implement the project using Java Spring Boot, Postman for API 
@@ -91,3 +92,6 @@ In summary, the project leverages Spring Boot for backend development, STS as th
 Overall, by following these guidelines and continuously striving for improvement, we can develop the train ticket booking application API in the best possible way, meeting the requirements 
 effectively and delivering value to users and stakeholders.
 ```
+=======
+# Train-ticket-booking
+>>>>>>> 25ab61b8f8689d34ddac7413e4a4019f6876b3d5
